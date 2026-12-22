@@ -23,8 +23,64 @@
 -> ELK Stack
 
 6. DevSecOps & Security
- 
 
+7. Agile Methodology & Project Management
+- Agile
+- Scrum
+- Jira
+
+
+ =========================================================================
+
+
+ 1. Version Control
+Git: Git is a distributed version control system used to track source code changes.It helps developers manage code versions, create branches and collaborate without losing previous changes.
+
+GitHub: GitHub is a cloud-based platform used to host Git repositories. It helps developers collaborate through pull requests, code reviews, branch management and source code sharing.
+
+
+2. Build & Dependencies
+Maven: Maven is a Java build automation and dependency management tool. It helps compile, test and package Spring Boot applications while managing required external libraries.
+
+Gradle: Gradle is another build automation and dependency management tool used in Java projects. It helps automate compilation, testing and packaging using Groovy or Kotlin-based build scripts.
+
+Lombok: Lombok is a Java library that reduces repetitive boilerplate code. Using annotations, developers can automatically generate getters, setters, constructors, builders and logging fields.
+
+SLF4J: SLF4J acts as a middle layer between your application and the actual logging framework. It provides a standard logging interface and works with logging implementations such as Logback to capture application logs.
+
+
+3. Testing & Code Quality
+JUnit 5: JUnit 5 is a Java unit testing framework used to write and execute automated test cases. It helps verify individual methods and application functionality.
+
+Mockito: Mockito is a Java mocking framework used in unit testing. It allows developers to mock dependencies such as repositories and external services so that individual components can be tested independently.
+
+JaCoCo: JaCoCo is a Java code coverage tool used to measure how much of the application code is executed during testing. It generates coverage reports that help identify untested code.
+
+JMeter: Apache JMeter is a performance and load-testing tool. It helps test REST APIs and applications under multiple concurrent users to understand response time and application performance.
+
+SonarQube: SonarQube is a code quality and security analysis platform. It identifies bugs, code smells and security vulnerabilities, helping developers maintain clean and reliable code.
+
+
+4. Containerization & CI/CD
+Docker: Docker is a containerization platform used to package applications along with their dependencies into containers. It helps Spring Boot microservices run consistently across different environments.
+
+Jenkins: Jenkins is an automation server used to implement CI/CD pipelines. It automates application builds, testing, code analysis, Docker image creation and deployment.
+
+
+5. Logging & Monitoring
+ELK Stack: ELK stands for Elasticsearch, Logstash and Kibana. It is used to collect, process, store, search and visualize application logs from multiple microservices in one centralized location.
+
+
+6. DevSecOps & Security
+DevSecOps: DevSecOps stands for Development, Security and Operations. It integrates security practices into every stage of software development and deployment instead of performing security checks only at the end.
+
+
+7. Agile Methodology & Project Management
+Agile: Agile is a software development methodology where applications are developed and delivered in small, incremental iterations. It encourages continuous feedback, collaboration and faster delivery of software.
+
+Scrum: Scrum is an Agile framework in which development work is divided into short iterations called sprints. It defines roles such as Scrum Master, Product Owner and Development Team, along with ceremonies like sprint planning, daily stand-ups, sprint reviews and retrospectives.
+
+Jira: Jira is a project management tool widely used by Agile teams to manage development activities. It helps teams create user stories, track tasks and bugs, manage sprint backlogs and monitor project progress.
 
 
 
